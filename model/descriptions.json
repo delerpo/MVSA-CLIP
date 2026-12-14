@@ -1,0 +1,297 @@
+{
+  "bottle": {
+    "name": "bottle",
+    "normal": "transparent body, no cracks or fractures, complete label, no missing or misaligned parts, uniform color with no spots or color variation, clean surface with no foreign objects or stains",
+    "abnormal": "cracked large,cracked small,dented large,dented small,leaking,discolored,deformed,missing cap,excessive condensation,unusual odor"
+  },
+  "cable": {
+    "name": "cable",
+    "normal": "smooth surface, no scratches or cracks, uniform color with no spots or color variation, no foreign objects or stains, intact connectors with no looseness or damage",
+    "abnormal": "twisted,knotted cable strands,detached connectors,excessive stretching,dents,corrosion,scorching along the cable,exposed conductive material"
+  },
+  "capsule": {
+    "name": "capsule",
+    "normal": "uniform size, smooth capsule shell, no brittleness, no excessive softness, no dents, no condensation, regular seams or joints, no specks, uniform color with no spots or color variation",
+    "abnormal": "irregular shape,discoloration coloring,crinkled,uneven seam,condensation inside the capsule,foreign particles,unusually soft or hard"
+  },
+  "carpet": {
+    "name": "carpet",
+    "normal": "smooth surface, no wrinkles or bubbles, uniform pattern, no missing or misaligned parts, uniform color with no spots or color variation, no foreign objects or stains",
+    "abnormal": "discoloration in a specific area,irregular patch or section with a different texture,frayed edges or unraveling fibers,burn mark or scorching"
+  },
+  "grid": {
+    "name": "grid",
+    "normal": "clear grid lines, no breaks or missing sections, uniform grid spacing, no twists or deformations, uniform color with no spots or color variation, no foreign objects or stains",
+    "abnormal": "crooked,cracks,excessive gaps,discoloration,deformation,missing,inconsistent spacing between grid elements,corrosion,visible signs,chipping"
+  },
+  "hazelnut": {
+    "name": "hazelnut",
+    "normal": "uniform color, no fungal growth, no foreign objects, normal texture, full shells, no signs of moisture, not stuck together",
+    "abnormal": "fungal growth,Unusual discoloration,rotten or foul odor emanating,insect infestation,wetness,misshapen shell,unusually thin,contaminants,unusual texture"
+  },
+  "leather": {
+    "name": "leather",
+    "normal": "smooth surface, no scratches or cracks, uniform color with no spots or color variation, no foreign objects or stains, consistent texture with no abnormal bumps or depressions",
+    "abnormal": "scratches,discoloration,creases,uneven texture,tears,brittleness,damage,seams,heat damage,mold"
+  },
+  "metal nut": {
+    "name": "metal nut",
+    "normal": "smooth surface, no scratches or rust, clear threads, no missing or damaged parts, uniform color with no spots or color variation, regular shape with no deformation or twisting, no foreign objects or stains",
+    "abnormal": "cracks,irregular threading,corrosion,missing,distortion,signs of discoloration,excessive wear on contact surfaces,inconsistent texture"
+  },
+  "pill": {
+    "name": "pill",
+    "normal": "smooth surface, no scratches or cracks, uniform color with no spots or color variation, regular shape with no deformation or missing corners, no foreign objects or stains, complete packaging with no damage or openings",
+    "abnormal": "irregular shape,crumbling texture,excessive powder,Uneven coating,presence of air bubbles,disintegration,abnormal specks"
+  },
+  "screw": {
+    "name": "screw",
+    "normal": "smooth surface, no scratches or rust, clear threads, no missing or damaged parts, uniform color with no spots or color variation, regular shape with no deformation or twisting, no foreign objects or stains",
+    "abnormal": "rust on the surface,bent,damaged threads,stripped threads,deformed top,coating damage,uneven grooves,inconsistent size"
+  },
+  "tile": {
+    "name": "tile",
+    "normal": "smooth surface, no cracks or fractures, clear pattern, no missing or misaligned parts, uniform color with no spots or color variation, no foreign objects or stains",
+    "abnormal": "chipped,irregularities,discoloration,efflorescence,warping,missing,depressions,lippage,fungus,damage"
+  },
+  "toothbrush": {
+    "name": "toothbrush",
+    "normal": "neat bristles, no shedding or damage, smooth handle surface, no scratches or cracks, uniform color with no spots or color variation, regular shape with no deformation or twisting, no foreign objects or stains",
+    "abnormal": "loose bristles,uneven bristle distribution,excessive shedding of bristles,staining on the bristles,abrasive texture,irregularities in the shape"
+  },
+  "transistor": {
+    "name": "transistor",
+    "normal": "smooth surface, no scratches or cracks, aligned pins, no bent or missing parts, uniform color with no spots or color variation, regular shape with no deformation or twisting, no foreign objects or stains",
+    "abnormal": "burn marks,detached leads,signs of corrosion,irregularities in the shape,presence of cracks or fractures,signs of physical trauma,irregularities in the surface texture"
+  },
+  "wood": {
+    "name": "wood",
+    "normal": "smooth surface, no cracks or fractures, clear grain, no missing or misaligned parts, uniform color with no spots or color variation, no foreign objects or stains",
+    "abnormal": "knots,warping,cracks along the grain,mold growth on the surface,staining from water damage,wood rot,woodworm holes,rough patches,protruding knots"
+  },
+  "zipper": {
+    "name": "zipper",
+    "normal": "smooth operation, no jamming or damage, aligned teeth, no missing or misaligned parts, uniform color with no spots or color variation, smooth surface with no scratches or cracks, no foreign objects or stains",
+    "abnormal": "bent,frayed,misaligned,excessive stiffness,corroded,detaches,loose,warped"
+  },
+  "candle": {
+    "name": "candle",
+    "normal": "smooth surface, no cracks or fissures, wax evenly distributed around the wick, flat and circular melt pool, no tunneling, wick upright and centered, no excess wax or spillage, uniform color with no spots or color variation",
+    "abnormal": "cracks or fissures in the wax,Wax pooling unevenly around the wick,tunneling,incomplete wax melt pool,irregular or flickering flame,other,extra wax in candle,wax melded out of the candle"
+  },
+  "cashew": {
+    "name": "cashew",
+    "normal": "uniform color, no fungal growth, no foreign objects, normal texture, full shells, no signs of moisture, not stuck together",
+    "abnormal": "uneven coloring,fungal growth,presence of foreign objects,unusual texture,empty shells,signs of moisture,stuck together"
+  },
+  "chewinggum": {
+    "name": "chewinggum",
+    "normal": "uniform color, no foreign objects, smooth surface, no color spots, consistent hardness",
+    "abnormal": "consistency,presence of foreign objects,uneven coloring,excessive hardness,similar colour spot"
+  },
+  "fryum": {
+    "name": "fryum",
+    "normal": "regular shape, no unusual odor, uniform color, smooth surface, no small scratches, no color spots, not stuck together",
+    "abnormal": "irregular shape,unusual odor,uneven coloring,unusual texture,small scratches,different colour spot,fryum stuck together,other"
+  },
+  "pipe fryum": {
+    "name": "pipe fryum",
+    "normal": "regular shape, no foreign objects, uniform color, no color spots, no unusual odor, empty interior, smooth texture, not stuck together",
+    "abnormal": "uneven shape,presence of foreign objects,different colour spot,unusual odor,empty interior,unusual texture,similar colour spot,stuck together"
+  },
+  "macaroni1": {
+    "name": "macaroni",
+    "normal": "regular shape, no small scratches, no small cracks, uniform color, no signs of insect infestation, smooth texture, consistent consistency",
+    "abnormal": "uneven shape ,small scratches,small cracks,uneven coloring,signs of insect infestation,uneven texture,Unusual consistency"
+  },
+  "macaroni2": {
+    "name": "macaroni",
+    "normal": "regular shape, no small scratches, no foreign particles, no excessive moisture, no signs of infestation, no small cracks, smooth texture",
+    "abnormal": "irregular shape,small scratches,presence of foreign particles,excessive moisture,Signs of infestation,small cracks,unusual texture"
+  },
+  "pcb1": {
+    "name": "pcb",
+    "normal": "no oxidation on the copper traces, no separation of layers, no solder bridges, no excessive solder residue, uniform color, even solder joints, no bowing of the board, all vias present",
+    "abnormal": "oxidation on the copper traces,separation of layers,presence of solder bridges,excessive solder residue,discoloration,Uneven solder joints,bowing of the board,missing vias"
+  },
+  "pcb2": {
+    "name": "pcb",
+    "normal": "no oxidation on the copper traces, no separation of layers, no solder bridges, no excessive solder residue, uniform color, even solder joints, no bowing of the board, all vias present",
+    "abnormal": "oxidation on the copper traces,separation of layers,presence of solder bridges,excessive solder residue,discoloration,Uneven solder joints,bowing of the board,missing vias"
+  },
+  "pcb3": {
+    "name": "pcb",
+    "normal": "no oxidation on the copper traces, no separation of layers, no solder bridges, no excessive solder residue, uniform color, even solder joints, no bowing of the board, all vias present",
+    "abnormal": "oxidation on the copper traces,separation of layers,presence of solder bridges,excessive solder residue,discoloration,Uneven solder joints,bowing of the board,missing vias"
+  },
+  "pcb4": {
+    "name": "pcb",
+    "normal": "no oxidation on the copper traces, no separation of layers, no solder bridges, no excessive solder residue, uniform color, even solder joints, no bowing of the board, all vias present",
+    "abnormal": "oxidation on the copper traces,separation of layers,presence of solder bridges,excessive solder residue,discoloration,Uneven solder joints,bowing of the board,missing vias"
+  },
+  "capsules": {
+    "name": "capsules",
+    "normal": "uniform capsule size, smooth capsule shell, no brittleness, no excessive softness, no dents, no condensation, regular seams or joints, no specks",
+    "abnormal": "uneven capsule size,capsule shell appears brittle,excessively soft,dents,condensation,irregular seams or joints,specks"
+  },
+  "bracket black": {
+    "name": "bracket black",
+    "normal": "smooth surface, clean edges, even paint finish, consistent color, free of stains, straight and rigid, well-aligned components, properly assembled",
+    "abnormal": "hole, scratches, uneven surface, chipped edge, peeling paint, inconsistent color, stains, cracks, minor rust, bent"
+  },
+  "bracket brown": {
+    "name": "bracket brown",
+    "normal": "smooth surface, clean edges, even paint finish, consistent color, free of stains, straight and rigid, well-aligned components, properly assembled, robust structure",
+    "abnormal": "bent, parts mismatch, uneven surface, chipped edge, peeling paint, inconsistent color, stains, cracks, minor rust, scratches, deformed"
+  },
+  "bracket white": {
+    "name": "bracket white",
+    "normal": "smooth surface, clean edges, even paint finish, consistent color, free of stains, straight and rigid, well-aligned components, properly assembled, bright and clean",
+    "abnormal": "defective painting, scratches, uneven surface, chipped edge, peeling paint, inconsistent color, stains, cracks, minor rust, missing parts, deformed"
+  },
+  "connector": {
+    "name": "connector",
+    "normal": "secure connection, properly soldered, clean and shiny surface, smooth edges, well-aligned components, properly assembled, functional and reliable",
+    "abnormal": "parts mismatch, loose connection, poor soldering, oxidized surface, scratches, deformed, missing parts, poor contact, loose"
+  },
+  "metal plate": {
+    "name": "metal plate",
+    "normal": "smooth surface, clean edges, even paint finish, consistent color, free of stains, straight and flat, well-aligned components, properly assembled, corrosion-resistant",
+    "abnormal": "major rust, total rust, scratches, uneven surface, chipped edge, peeling paint, severe rust, cracks, holes, deformed, corrosion"
+  },
+  "tubes": {
+    "name": "tubes",
+    "normal": "smooth surface, clean edges, even paint finish, consistent color, free of stains, straight and uniform, well-aligned components, properly assembled, unobstructed interior, durable and strong",
+    "abnormal": "anomalous, internal blockage, deformed, abnormal bending, uneven surface, chipped edge, peeling paint, severe rust, cracks, holes, internal damage, external damage"
+  },
+  "01": {
+    "name": "ring components",
+    "normal": "smooth and uniform surface, no visible scratches or deformations, consistent color and texture",
+    "abnormal": "visible scratches or grooves, deformations or irregularities, color inconsistencies or discoloration"
+  },
+  "02": {
+    "name": "wood materials",
+    "normal": "clear and consistent grain pattern, uniform color and texture, no visible cracks or defects",
+    "abnormal": "cracks or splits in the wood, discoloration or stains, irregular grain patterns"
+  },
+  "03": {
+    "name": "layered components",
+    "normal": "clear and distinct layer boundaries, uniform color and texture across layers, no visible cracks or deformations",
+    "abnormal": "blurred or indistinct layer boundaries, cracks or deformations within layers, color inconsistencies or discoloration"
+  },
+  "Class1": {
+    "name": "texture",
+    "normal": "uniform, regular woven texture with smooth surface and no visible defects",
+    "abnormal": "scratches, stains, cracks affecting the woven texture"
+  },
+  "Class2": {
+    "name": "texture",
+    "normal": "uniform, dense fibrous texture with smooth surface and no visible defects",
+    "abnormal": "fiber breaks, fiber tangling, stains affecting the fibrous texture"
+  },
+  "Class3": {
+    "name": "texture",
+    "normal": "uniform, dense granular texture with smooth surface and no visible defects",
+    "abnormal": "color inconsistencies, particle clustering, holes affecting the granular texture"
+  },
+  "Class4": {
+    "name": "texture",
+    "normal": "uniform, symmetrical radiating lines with clear distribution and no visible defects",
+    "abnormal": "line breaks, uneven lines, blurred center point affecting the radiating lines"
+  },
+  "Class5": {
+    "name": "texture",
+    "normal": "uniform, dense granular texture with smooth surface and no visible defects",
+    "abnormal": "color inconsistencies, particle clustering, holes affecting the granular texture"
+  },
+  "Class6": {
+    "name": "texture",
+    "normal": "uniform, dense granular texture with smooth surface and no visible defects",
+    "abnormal": "color inconsistencies, particle clustering, holes affecting the granular texture"
+  },
+  "Class7": {
+    "name": "texture",
+    "normal": "uniform, dense vertical lines with clear distribution and no visible defects",
+    "abnormal": "line breaks, uneven lines, blurred lines affecting the vertical lines"
+  },
+  "Class8": {
+    "name": "texture",
+    "normal": "uniform, dense vertical stripes with clear distribution and no visible defects",
+    "abnormal": "stripe breaks, uneven stripes, blurred stripes affecting the vertical stripes"
+  },
+  "Class9": {
+    "name": "texture",
+    "normal": "uniform, dense granular texture with smooth surface and no visible defects",
+    "abnormal": "color inconsistencies, particle clustering, holes affecting the granular texture"
+  },
+  "Class10": {
+    "name": "texture",
+    "normal": "uniform, clear radiating lines with clear distribution and no visible defects",
+    "abnormal": "line breaks, uneven lines, blurred lines affecting the radiating lines"
+  },
+  "SDD": {
+    "name": "electrical commutators",
+    "normal": "smooth and clean surface, even and consistent color, well-defined segments with sharp edges, no visible wear or damage, properly aligned with the motor shaft, free of debris or contaminants, good electrical conductivity, no visible corrosion or oxidation, securely fastened components, properly functioning brushes with even wear, consistent gap between segments, smooth rotation without vibration or noise",
+    "abnormal": "surface scratches or grooves, color inconsistencies or discoloration, worn or rounded segment edges, visible wear or damage on segments, misalignment with the motor shaft, presence of debris or contaminants, poor electrical conductivity, visible corrosion or oxidation, loose or missing components, uneven brush wear or damaged brushes, inconsistent gap between segments, rough rotation with vibration or noise, arcing or sparking during operation, overheating"
+  },
+  "Woven 001": {
+    "name": "Woven ",
+    "normal": "tightly woven threads, smooth and even texture, consistent color throughout, free of loose threads, no visible knots or tangles, well-defined pattern, clean and neat edges",
+    "abnormal": "loose or broken threads, uneven texture, color inconsistencies, loose threads or fraying, visible knots or tangles, distorted pattern, ragged or damaged edges"
+  },
+  "Woven 127": {
+    "name": "Woven ",
+    "normal": "tightly woven threads, smooth and even texture, consistent color throughout, free of loose threads, no visible knots or tangles, well-defined pattern, clean and neat edges",
+    "abnormal": "loose or broken threads, uneven texture, color inconsistencies, loose threads or fraying, visible knots or tangles, distorted pattern, ragged or damaged edges"
+  },
+  "Woven 104": {
+    "name": "Woven ",
+    "normal": "tightly woven threads, smooth and even texture, consistent color throughout, free of loose threads, no visible knots or tangles, well-defined pattern, clean and neat edges",
+    "abnormal": "loose or broken threads, uneven texture, color inconsistencies, loose threads or fraying, visible knots or tangles, distorted pattern, ragged or damaged edges"
+  },
+  "Stratified 154": {
+    "name": "Stratified ",
+    "normal": "clear layering with distinct boundaries, smooth and even surface, consistent color within each layer, no cracks or gaps between layers, uniform thickness, well-aligned layers, clean and neat edges",
+    "abnormal": "blurred or indistinct layer boundaries, uneven surface, color inconsistencies within layers, cracks or gaps between layers, variable thickness, misaligned layers, ragged or damaged edges"
+  },
+  "Blotchy 099": {
+    "name": "Blotchy ",
+    "normal": "distinct and well-defined blotches, smooth and even background, consistent color in blotches, no bleeding or smudging, even distribution of blotches, clean and neat edges",
+    "abnormal": "indistinct or blurred blotches, uneven background, color inconsistencies in blotches, bleeding or smudging, uneven distribution of blotches, ragged or damaged edges"
+  },
+  "Woven 068": {
+    "name": "Woven ",
+    "normal": "tightly woven threads, smooth and even texture, consistent color throughout, free of loose threads, no visible knots or tangles, well-defined pattern, clean and neat edges",
+    "abnormal": "loose or broken threads, uneven texture, color inconsistencies, loose threads or fraying, visible knots or tangles, distorted pattern, ragged or damaged edges"
+  },
+  "Woven 125": {
+    "name": "Woven ",
+    "normal": "tightly woven threads, smooth and even texture, consistent color throughout, free of loose threads, no visible knots or tangles, well-defined pattern, clean and neat edges",
+    "abnormal": "loose or broken threads, uneven texture, color inconsistencies, loose threads or fraying, visible knots or tangles, distorted pattern, ragged or damaged edges"
+  },
+  "Marbled 078": {
+    "name": "Marbled ",
+    "normal": "distinct and well-defined marble patterns, smooth and even background, consistent color transitions, no bleeding or smudging, even distribution of patterns, clean and neat edges",
+    "abnormal": "indistinct or blurred marble patterns, uneven background, color inconsistencies in transitions, bleeding or smudging, uneven distribution of patterns, ragged or damaged edges"
+  },
+  "Perforated 037": {
+    "name": "Perforated ",
+    "normal": "uniformly spaced holes, smooth and even surface around holes, consistent hole size, no jagged or rough edges around holes, clean and neat edges, no missing or extra holes",
+    "abnormal": "irregularly spaced holes, uneven surface around holes, inconsistent hole size, jagged or rough edges around holes, ragged or damaged edges, missing or extra holes"
+  },
+  "Mesh 114": {
+    "name": "Mesh ",
+    "normal": "uniform and consistent mesh pattern, smooth and even texture, consistent opening size, no loose or broken threads, no visible knots or tangles, clean and neat edges",
+    "abnormal": "irregular or inconsistent mesh pattern, uneven texture, inconsistent opening size, loose or broken threads, visible knots or tangles, ragged or damaged edges"
+  },
+  "Fibrous 183": {
+    "name": "Fibrous ",
+    "normal": "fine and evenly distributed fibers, smooth and even texture, consistent color throughout, no clumping or matting, clean and neat edges",
+    "abnormal": "coarse or unevenly distributed fibers, uneven texture, color inconsistencies, clumping or matting, ragged or damaged edges"
+  },
+  "Matted 069": {
+    "name": "Matted ",
+    "normal": "densely packed fibers, smooth and even surface, consistent color throughout, no loose fibers, clean and neat edges",
+    "abnormal": "loosely packed fibers, uneven surface, color inconsistencies, loose fibers, ragged or damaged edges"
+  }
+}
